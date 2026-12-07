@@ -39,7 +39,7 @@ Keep the two apart: don't add Form 4 code here or tender code there.
   after 3 failed runs in a row (at most once per 6 hours).
 
 ## Secrets (GitHub Actions; never commit them, the repo is public)
-- `NTFY_TENDER_TOPIC` (coleto981), `SEC_USER_AGENT` ("Name email").
+- `NTFY_TENDER_TOPIC` (the tender ntfy topic), `SEC_USER_AGENT` ("Name email").
 - State files (committed by the workflow): state/tender_seen.json,
   tender_offers.json, tender_health.json, tender_alerts.jsonl.
 
@@ -65,4 +65,16 @@ odd-lot "not found" (6 offers, full text searched), result counts (4 filings).
 ## Owner's decisions (2026-12-07)
 - Both issuer buybacks and third-party takeovers; all updates; mini-tenders that are on EDGAR.
 - Skip non-traded funds. Label non-stock tenders, low priority. Expiry reminder: yes.
-- Separate ntfy topic (coleto981) and separate repo from the Form 4 tracker.
+- Separate ntfy topic and separate repo from the Form 4 tracker.
+
+## Owner's other builds (overview, 2026-12-07)
+The owner runs three separate alert builds. Each has its own ntfy topic. **Don't change
+one build while working on another.**
+| Build | Where it lives | Schedule |
+|---|---|---|
+| RMT (Reverse Morris Trust) monitor | Claude scheduled task "RMT filing monitor (weekdays 7:15 AM ET)"; backup copy of its prompt + script in repo `colerfl/rmt-monitor` | Weekdays 7:15 AM ET |
+| Form 4 insider-buying tracker | GitHub repo `colerfl/form4-tracker` (GitHub Actions) | ~hourly (cron every 5 min) |
+| Tender offer tracker | GitHub repo `colerfl/tender-tracker` (GitHub Actions) | ~hourly (cron every 10 min) |
+
+**ntfy topic names act like passwords: never write them into any repo file**
+(these repos are public). They live only in GitHub Actions secrets and the scheduled task.
