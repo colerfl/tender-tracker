@@ -1,0 +1,37 @@
+name: tender-tracker
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tender-tracker
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Poll EDGAR for tender offers and send alerts
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TENDER_TOPIC }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python3 tender.py
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "tender-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/tender_*
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "tender state update"
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
