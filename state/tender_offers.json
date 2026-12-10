@@ -10,5 +10,19 @@
   "price": 2.7,
   "seen": "2026-12-08",
   "ticker": "AYTU"
+ },
+ "896493": {
+  "expires": "2027-12-31",
+  "index": "https://www.sec.gov/Archives/edgar/data/896493/000119380526001610/0001193805-26-001610-index.htm",
+  "name": "Hyperscale Data, Inc.",
+  "odd_lot": false,
+  "offer_price": 0.26,
+  "original": "https://www.sec.gov/Archives/edgar/data/896493/000119380526001516/0001193805-26-001516-index.htm",
+  "outstanding": 218897194,
+  "price": 0.26,
+  "reminded": false,
+  "seen": "2026-12-10",
+  "shares": 192308000,
+  "ticker": "GPUS"
  }
 }
