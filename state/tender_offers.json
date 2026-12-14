@@ -11,6 +11,23 @@
   "seen": "2026-12-11",
   "ticker": "AYTU"
  },
+ "1726445": {
+  "dollar_cap": 40000000.0,
+  "dutch": true,
+  "expires": "2027-02-25",
+  "index": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526495976/0001193125-26-495976-index.htm",
+  "name": "Seer, Inc.",
+  "odd_lot": true,
+  "offer_price": 2.05,
+  "original": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/0001193125-26-480850-index.htm",
+  "outstanding": 56170532,
+  "price_high": 2.35,
+  "price_low": 2.05,
+  "reminded": false,
+  "seen": "2026-12-14",
+  "shares": 17021276,
+  "ticker": "SEER"
+ },
  "1819574": {
   "dollar_cap": 5000000.0,
   "dutch": true,
