@@ -24,5 +24,18 @@
   "seen": "2026-12-10",
   "shares": 192308000,
   "ticker": "GPUS"
+ },
+ "930236": {
+  "expires": "2026-12-15",
+  "index": "https://www.sec.gov/Archives/edgar/data/930236/000110465926136623/0001104659-26-136623-index.htm",
+  "name": "REDWOOD TRUST INC",
+  "odd_lot": true,
+  "offer_price": 25.0,
+  "original": "https://www.sec.gov/Archives/edgar/data/930236/000110465926128773/0001104659-26-128773-index.htm",
+  "outstanding": 17360000,
+  "price": 25.0,
+  "reminded": true,
+  "seen": "2026-12-14",
+  "ticker": "RWT"
  }
 }
