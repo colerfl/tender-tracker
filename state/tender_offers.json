@@ -42,7 +42,7 @@
   "dollar_cap": 5000000.0,
   "dutch": true,
   "expires": "2027-02-18",
-  "index": "https://www.sec.gov/Archives/edgar/data/1819574/000114036126047914/0001140361-26-047914-index.htm",
+  "index": "https://www.sec.gov/Archives/edgar/data/1819574/000114036126048361/0001140361-26-048361-index.htm",
   "name": "Bark, Inc.",
   "odd_lot": true,
   "offer_price": 9.5,
@@ -50,7 +50,7 @@
   "price_high": 10.5,
   "price_low": 9.5,
   "reminded": false,
-  "seen": "2026-12-14",
+  "seen": "2026-12-16",
   "shares": 526315,
   "ticker": "BARK"
  },
