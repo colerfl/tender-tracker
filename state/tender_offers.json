@@ -9,6 +9,21 @@
   "seen": "2026-12-15",
   "ticker": "SPWH"
  },
+ "1273441": {
+  "dollar_cap": 80000000.0,
+  "dutch": true,
+  "expires": "2027-01-19",
+  "index": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526501708/0001193125-26-501708-index.htm",
+  "name": "GRAN TIERRA ENERGY INC.",
+  "odd_lot": false,
+  "offer_price": 9.95,
+  "outstanding": 36999443,
+  "price_high": 10.95,
+  "price_low": 9.95,
+  "reminded": false,
+  "seen": "2026-12-18",
+  "ticker": "GTE"
+ },
  "1726445": {
   "dollar_cap": 40000000.0,
   "dutch": true,
