@@ -36,6 +36,18 @@
   "seen": "2026-12-18",
   "ticker": "GTE"
  },
+ "1653384": {
+  "expires": "2027-03-11",
+  "index": "https://www.sec.gov/Archives/edgar/data/1750932/000175093226000008/0001750932-26-000008-index.htm",
+  "name": "Runway Growth Finance Corp.",
+  "odd_lot": false,
+  "offer_price": 7.0,
+  "outstanding": 40741106,
+  "price": 7.0,
+  "reminded": false,
+  "seen": "2026-12-21",
+  "ticker": "RWAY"
+ },
  "1683606": {
   "index": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504398/0001193125-26-504398-index.htm",
   "name": "Cars.com Inc.",
