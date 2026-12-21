@@ -1,4 +1,16 @@
 {
+ "1096275": {
+  "exchange": true,
+  "expires": "2026-12-28",
+  "index": "https://www.sec.gov/Archives/edgar/data/1096275/000143774926040326/0001437749-26-040326-index.htm",
+  "name": "Worksport Ltd",
+  "odd_lot": false,
+  "original": "https://www.sec.gov/Archives/edgar/data/1096275/000143774926038308/0001437749-26-038308-index.htm",
+  "outstanding": 1527963,
+  "seen": "2026-12-21",
+  "shares": 1527963,
+  "ticker": "WKSP"
+ },
  "1132105": {
   "all_shares": true,
   "index": "https://www.sec.gov/Archives/edgar/data/2167201/000110465926136996/0001104659-26-136996-index.htm",
