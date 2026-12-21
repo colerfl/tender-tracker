@@ -53,6 +53,18 @@
   "shares": 17021276,
   "ticker": "SEER"
  },
+ "1799567": {
+  "all_shares": true,
+  "expires": "2026-12-29",
+  "index": "https://www.sec.gov/Archives/edgar/data/1799567/000119312526503992/0001193125-26-503992-index.htm",
+  "name": "DoubleDown Interactive Co., Ltd.",
+  "odd_lot": false,
+  "offer_price": 16.25,
+  "price": 16.25,
+  "reminded": false,
+  "seen": "2026-12-21",
+  "ticker": "DDI"
+ },
  "1819574": {
   "dollar_cap": 5000000.0,
   "dutch": true,
