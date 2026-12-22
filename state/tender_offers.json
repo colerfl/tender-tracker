@@ -103,6 +103,20 @@
   "shares": 526315,
   "ticker": "BARK"
  },
+ "1843586": {
+  "all_shares": true,
+  "expires": "2027-01-13",
+  "index": "https://www.sec.gov/Archives/edgar/data/2154638/000110465926139911/0001104659-26-139911-index.htm",
+  "name": "Oatly Group AB",
+  "odd_lot": false,
+  "offer_price": 0.2065,
+  "original": "https://www.sec.gov/Archives/edgar/data/1843586/000110465926130588/0001104659-26-130588-index.htm",
+  "outstanding": 638251521,
+  "price": 0.2065,
+  "reminded": false,
+  "seen": "2026-12-22",
+  "ticker": "OTLY"
+ },
  "813298": {
   "index": "https://www.sec.gov/Archives/edgar/data/1771792/000199937126028037/0001999371-26-028037-index.htm",
   "name": "DESTINATION XL GROUP, INC.",
