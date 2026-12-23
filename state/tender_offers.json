@@ -36,6 +36,14 @@
   "seen": "2026-12-18",
   "ticker": "GTE"
  },
+ "1471055": {
+  "exchange": true,
+  "index": "https://www.sec.gov/Archives/edgar/data/1471055/000114036126049366/0001140361-26-049366-index.htm",
+  "name": "Banco Santander (Brasil) S.A.",
+  "odd_lot": false,
+  "seen": "2026-12-23",
+  "ticker": "BSBR"
+ },
  "1653384": {
   "expires": "2027-03-11",
   "index": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
