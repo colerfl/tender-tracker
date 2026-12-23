@@ -104,12 +104,12 @@
   "ticker": "BARK"
  },
  "813298": {
-  "index": "https://www.sec.gov/Archives/edgar/data/1771792/000199937126028037/0001999371-26-028037-index.htm",
+  "index": "https://www.sec.gov/Archives/edgar/data/1771792/000199937126028366/0001999371-26-028366-index.htm",
   "name": "DESTINATION XL GROUP, INC.",
   "odd_lot": false,
   "offer_price": 0.85,
   "price": 0.85,
-  "seen": "2026-12-21",
+  "seen": "2026-12-23",
   "shares": 23500000,
   "ticker": "DXLG"
  },
