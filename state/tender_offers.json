@@ -45,7 +45,8 @@
   "ticker": "BSBR"
  },
  "1626450": {
-  "index": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508952/0001193125-26-508952-index.htm",
+  "all_shares": true,
+  "index": "https://www.sec.gov/Archives/edgar/data/2171169/000119312526508978/0001193125-26-508978-index.htm",
   "name": "Commerce.com, Inc.",
   "odd_lot": false,
   "offer_price": 4.15,
