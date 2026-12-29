@@ -2,7 +2,7 @@
  "1132105": {
   "all_shares": true,
   "expires": "2027-01-12",
-  "index": "https://www.sec.gov/Archives/edgar/data/2167201/000110465926141162/0001104659-26-141162-index.htm",
+  "index": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526511410/0001193125-26-511410-index.htm",
   "name": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
   "odd_lot": false,
   "offer_price": 3.05,
@@ -111,6 +111,18 @@
   "seen": "2026-12-16",
   "shares": 526315,
   "ticker": "BARK"
+ },
+ "1923622": {
+  "expires": "2027-01-28",
+  "index": "https://www.sec.gov/Archives/edgar/data/1923622/000119312526511433/0001193125-26-511433-index.htm",
+  "name": "PGIM Private Credit Fund",
+  "odd_lot": false,
+  "offer_price": 24.21,
+  "price": 24.21,
+  "reminded": false,
+  "seen": "2026-12-29",
+  "shares": 656984,
+  "ticker": "PGIM"
  },
  "813298": {
   "index": "https://www.sec.gov/Archives/edgar/data/1771792/000199937126028636/0001999371-26-028636-index.htm",
