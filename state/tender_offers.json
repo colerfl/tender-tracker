@@ -1,12 +1,15 @@
 {
  "1132105": {
   "all_shares": true,
-  "index": "https://www.sec.gov/Archives/edgar/data/2167201/000110465926136996/0001104659-26-136996-index.htm",
+  "expires": "2027-01-12",
+  "index": "https://www.sec.gov/Archives/edgar/data/2167201/000110465926141162/0001104659-26-141162-index.htm",
   "name": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
   "odd_lot": false,
   "offer_price": 3.05,
+  "outstanding": 39506889,
   "price": 3.05,
-  "seen": "2026-12-15",
+  "reminded": false,
+  "seen": "2026-12-29",
   "ticker": "SPWH"
  },
  "1273441": {
